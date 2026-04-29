@@ -8,7 +8,7 @@ import Coupons from './pages/Coupons';
 
 // In production, this should be your backend URL.
 // For development, assuming backend runs on 3001
-const SOCKET_URL = 'https://couponsweb-production.up.railway.app';
+const SOCKET_URL = 'https://couponsweb-production-1.up.railway.app';
 
 function App() {
   const [activeUsers, setActiveUsers] = useState(0);

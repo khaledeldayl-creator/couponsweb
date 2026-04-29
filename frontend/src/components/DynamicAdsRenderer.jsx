@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 
-const API_URL = 'https://couponsweb-production.up.railway.app/api';
+const API_URL = 'https://couponsweb-production-1.up.railway.app/api';
 
 const DynamicAdItem = ({ ad }) => {
   const containerRef = useRef(null);

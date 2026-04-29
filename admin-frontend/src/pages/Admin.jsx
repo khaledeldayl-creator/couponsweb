@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
-const API_URL = 'https://couponsweb-production.up.railway.app/api/admin';
-const BASE_URL = 'https://couponsweb-production.up.railway.app';
+const API_URL = 'https://couponsweb-production-1.up.railway.app/api/admin';
+const BASE_URL = 'https://couponsweb-production-1.up.railway.app';
 
 const Admin = () => {
   const [settings, setSettings] = useState({
@@ -200,7 +200,7 @@ const Admin = () => {
   const handleEndRound = async () => {
     if (!window.confirm('هل أنت متأكد من إنهاء الجولة الحالية وبدء جولة جديدة؟ سيتم أرشفة الجولة الحالية في السجل.')) return;
     try {
-      const res = await fetch(`https://couponsweb-production.up.railway.app/api/admin/draw/end`, { method: 'POST', headers: getHeaders() });
+      const res = await fetch(`https://couponsweb-production-1.up.railway.app/api/admin/draw/end`, { method: 'POST', headers: getHeaders() });
       const data = await res.json();
       if (data.error) showToast(data.error, 'error');
       else {
@@ -222,7 +222,7 @@ const Admin = () => {
     }
     
     try {
-      const res = await fetch(`https://couponsweb-production.up.railway.app/api/admin/system/reset`, { method: 'POST', headers: getHeaders() });
+      const res = await fetch(`https://couponsweb-production-1.up.railway.app/api/admin/system/reset`, { method: 'POST', headers: getHeaders() });
       const data = await res.json();
       if (data.error) showToast(data.error, 'error');
       else {

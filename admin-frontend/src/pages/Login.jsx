@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const API_URL = 'https://couponsweb-production.up.railway.app/api/admin';
+const API_URL = 'https://couponsweb-production-1.up.railway.app/api/admin';
 
 const Login = () => {
   const [username, setUsername] = useState('');

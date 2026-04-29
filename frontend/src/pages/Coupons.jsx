@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import DynamicAdsRenderer from '../components/DynamicAdsRenderer';
 
-const API_URL = 'https://couponsweb-production.up.railway.app/api';
+const API_URL = 'https://couponsweb-production-1.up.railway.app/api';
 // ── Confetti Component ──────────────────────────
 const Confetti = () => {
   const colors = ['#FFD700', '#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FFEAA7', '#DDA0DD'];
@@ -45,7 +45,7 @@ const AdBanner = ({ ads }) => {
   return (
     <div className="ad-banner">
       <div className="ad-banner-tag">إعلان مميز ✨</div>
-      <img src={`https://couponsweb-production.up.railway.app${ad.imageUrl}`} alt="إعلان" className="ad-banner-img" />
+      <img src={`https://couponsweb-production-1.up.railway.app${ad.imageUrl}`} alt="إعلان" className="ad-banner-img" />
       {ad.caption && <p className="ad-banner-caption">{ad.caption}</p>}
     </div>
   );
